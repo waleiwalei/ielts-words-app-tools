@@ -1,0 +1,19 @@
+{
+  "name": "ielts-story-audio-generator",
+  "version": "1.0.0",
+  "description": "自动使用 NoteGPT 生成雅思词汇故事音频",
+  "main": "notegpt-automation.js",
+  "scripts": {
+    "extract": "node extract-english.js",
+    "generate": "node notegpt-automation.js",
+    "parse": "node parse-words.js",
+    "start": "npm run extract && npm run generate"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

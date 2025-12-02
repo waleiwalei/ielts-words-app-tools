@@ -1,0 +1,200 @@
+{
+  "totalSections": 32,
+  "parts": [
+    {
+      "name": "Part 1",
+      "subtitle": "Childhood",
+      "sectionCount": 8,
+      "sections": [
+        {
+          "id": "1.1",
+          "title": "The Mountain and the Sky",
+          "wordCount": 256
+        },
+        {
+          "id": "1.2",
+          "title": "The Storm",
+          "wordCount": 264
+        },
+        {
+          "id": "1.3",
+          "title": "The Waters of Home",
+          "wordCount": 290
+        },
+        {
+          "id": "2.1",
+          "title": "Grandmother's Herb Garden",
+          "wordCount": 231
+        },
+        {
+          "id": "2.2",
+          "title": "The Forest Classroom",
+          "wordCount": 238
+        },
+        {
+          "id": "3.1",
+          "title": "The Wounded Fawn",
+          "wordCount": 237
+        },
+        {
+          "id": "3.2",
+          "title": "The Conservation Patrol",
+          "wordCount": 258
+        },
+        {
+          "id": "4.1",
+          "title": "The Night of the Stars",
+          "wordCount": 257
+        }
+      ]
+    },
+    {
+      "name": "Part 2",
+      "subtitle": "Student Years",
+      "sectionCount": 9,
+      "sections": [
+        {
+          "id": "5.1",
+          "title": "First Day at County Middle School",
+          "wordCount": 225
+        },
+        {
+          "id": "5.2",
+          "title": "High School Pressure",
+          "wordCount": 208
+        },
+        {
+          "id": "5.3",
+          "title": "University Entrance",
+          "wordCount": 224
+        },
+        {
+          "id": "5.4",
+          "title": "Research and Papers",
+          "wordCount": 235
+        },
+        {
+          "id": "5.5",
+          "title": "Graduation",
+          "wordCount": 195
+        },
+        {
+          "id": "6.1",
+          "title": "The Laboratory",
+          "wordCount": 200
+        },
+        {
+          "id": "6.2",
+          "title": "Innovation and Patents",
+          "wordCount": 199
+        },
+        {
+          "id": "7.1",
+          "title": "Cultural Heritage",
+          "wordCount": 221
+        },
+        {
+          "id": "8.1",
+          "title": "Learning Languages",
+          "wordCount": 206
+        }
+      ]
+    },
+    {
+      "name": "Part 3",
+      "subtitle": "Independence",
+      "sectionCount": 8,
+      "sections": [
+        {
+          "id": "9.1",
+          "title": "Media and Arts",
+          "wordCount": 193
+        },
+        {
+          "id": "9.2",
+          "title": "Sports and Competition",
+          "wordCount": 187
+        },
+        {
+          "id": "10.1",
+          "title": "Materials and Products",
+          "wordCount": 178
+        },
+        {
+          "id": "10.2",
+          "title": "Home Furnishing",
+          "wordCount": 183
+        },
+        {
+          "id": "11.1",
+          "title": "Fashion and Style",
+          "wordCount": 176
+        },
+        {
+          "id": "12.1",
+          "title": "Food and Cooking",
+          "wordCount": 174
+        },
+        {
+          "id": "13.1",
+          "title": "Architecture and Buildings",
+          "wordCount": 168
+        },
+        {
+          "id": "14.1",
+          "title": "Transportation",
+          "wordCount": 177
+        }
+      ]
+    },
+    {
+      "name": "Part 4",
+      "subtitle": "Maturity",
+      "sectionCount": 5,
+      "sections": [
+        {
+          "id": "15.1",
+          "title": "Government and Society",
+          "wordCount": 174
+        },
+        {
+          "id": "16.1",
+          "title": "Economics and Business",
+          "wordCount": 161
+        },
+        {
+          "id": "17.1",
+          "title": "Law and Justice",
+          "wordCount": 174
+        },
+        {
+          "id": "18.1",
+          "title": "Grandfather's War Stories",
+          "wordCount": 197
+        },
+        {
+          "id": "19.1",
+          "title": "Professional Roles",
+          "wordCount": 166
+        }
+      ]
+    },
+    {
+      "name": "Part 5",
+      "subtitle": "Turning Thirty",
+      "sectionCount": 2,
+      "sections": [
+        {
+          "id": "20.1",
+          "title": "Daily Behaviors",
+          "wordCount": 184
+        },
+        {
+          "id": "21.1",
+          "title": "Body and Health",
+          "wordCount": 184
+        }
+      ]
+    }
+  ]
+}
